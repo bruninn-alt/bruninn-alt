@@ -33,13 +33,6 @@ How do you stop two people from booking the same time? A PostgreSQL lock puts re
 In the [concurrency test](https://github.com/bruninn-alt/agenda-barbearia/blob/main/tests/integracao/concorrencia.test.ts), twelve customers request the same hour: one gets it and eleven are told it's taken. The barbershop is fictional.<br>
 TypeScript, Next.js and PostgreSQL
 
-### [Portfolio](https://github.com/bruninn-alt/portfolio)
-
-How do you maintain a site in two languages without paying for a server? Content is edited in a local Django admin panel, and a command generates the static version that goes online.
-
-[Visit the site](https://bruno-scarpante.pages.dev/en/)<br>
-Python, Django and SQLite
-
 <sub>These projects were developed with the help of AI tools. Each README, in Portuguese, explains the decisions, tests and limitations.</sub>
 
 ## From the shop floor to software

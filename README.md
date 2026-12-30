@@ -33,13 +33,6 @@ Como evitar que duas pessoas reservem o mesmo horário? Uma trava no PostgreSQL 
 No [teste de concorrência](https://github.com/bruninn-alt/agenda-barbearia/blob/main/tests/integracao/concorrencia.test.ts), doze clientes pedem a mesma hora: um consegue e onze recebem um aviso. A barbearia é fictícia.<br>
 TypeScript, Next.js e PostgreSQL
 
-### [Portfólio](https://github.com/bruninn-alt/portfolio)
-
-Como manter um site em dois idiomas sem pagar por um servidor? O conteúdo é editado em um painel Django no computador, e um comando gera a versão estática que vai ao ar.
-
-[Ver o site](https://bruno-scarpante.pages.dev/pt/)<br>
-Python, Django e SQLite
-
 <sub>Os projetos foram desenvolvidos com auxílio de ferramentas de IA. Cada README explica as decisões, os testes e os limites.</sub>
 
 ## Da indústria ao software
