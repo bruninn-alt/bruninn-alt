@@ -13,6 +13,10 @@
 
 Um losango vermelho e dois pulsos percorrem os dias com atividade, três vezes, e param. As cores das células não mudam. Quem pede menos movimento no sistema vê só a faixa, e há arquivos `-static` sem animação. Os SVGs não têm scripts.
 
+## O banner
+
+As letras do nome sobem uma a uma, os pontos do retrato se juntam e a frase é digitada. Tudo acontece uma vez, em menos de quatro segundos. Há versões `-static` para quem pede menos movimento no sistema.
+
 ## Atualizar
 
 O fluxo [`activity.yml`](../.github/workflows/activity.yml) roda todos os dias e também pode ser iniciado em **Actions → Atividade → Run workflow**. Ele só cria um commit se os dados mudarem, com a identidade do robô do GitHub.
@@ -30,6 +34,6 @@ Se a API falhar, os arquivos anteriores são mantidos e o fluxo termina com erro
 
 ## Créditos
 
-- Ícones: [Devicon 2.18.0](https://github.com/devicons/devicon), licença MIT, em uma só cor. O [texto da licença](LICENCA-DEVICON.txt) acompanha os arquivos. As marcas pertencem aos seus donos.
+- Ícones: [Devicon 2.18.0](https://github.com/devicons/devicon), licença MIT. O verde do Django foi ajustado para cada tema. O [texto da licença](LICENCA-DEVICON.txt) acompanha os arquivos. As marcas pertencem aos seus donos.
 - Letras do banner: DM Sans e JetBrains Mono, ambas sob a SIL Open Font License 1.1, convertidas em contornos.
 - Retrato em retícula, banner e animação: feitos para este perfil. O retrato é de uso pessoal.

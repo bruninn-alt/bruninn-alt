@@ -1,6 +1,10 @@
 **Português** · [English](https://github.com/bruninn-alt/bruninn-alt/blob/main/README.en.md)
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-light-static.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-pt-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-pt-light-static.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.svg">
@@ -51,11 +55,11 @@ estudando  bancos de dados e IA
 2027       IA e segurança de software
 ```
 
-**Back-end**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg"><img src="assets/icons/python-light.svg" alt="" width="18" height="18"></picture> Python &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/fastapi-dark.svg"><img src="assets/icons/fastapi-light.svg" alt="" width="18" height="18"></picture> FastAPI &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/django-dark.svg"><img src="assets/icons/django-light.svg" alt="" width="18" height="18"></picture> Django
+**Back-end**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg"><img src="assets/icons/python-light.svg" alt="" width="22" height="22"></picture> Python &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/fastapi-dark.svg"><img src="assets/icons/fastapi-light.svg" alt="" width="22" height="22"></picture> FastAPI &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/django-dark.svg"><img src="assets/icons/django-light.svg" alt="" width="22" height="22"></picture> Django
 
-**Dados**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg"><img src="assets/icons/postgresql-light.svg" alt="" width="18" height="18"></picture> PostgreSQL &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/sqlite-dark.svg"><img src="assets/icons/sqlite-light.svg" alt="" width="18" height="18"></picture> SQLite
+**Dados**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg"><img src="assets/icons/postgresql-light.svg" alt="" width="22" height="22"></picture> PostgreSQL &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/sqlite-dark.svg"><img src="assets/icons/sqlite-light.svg" alt="" width="22" height="22"></picture> SQLite
 
-**Automação**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/githubactions-dark.svg"><img src="assets/icons/githubactions-light.svg" alt="" width="18" height="18"></picture> GitHub Actions &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/arduino-dark.svg"><img src="assets/icons/arduino-light.svg" alt="" width="18" height="18"></picture> Arduino e ESP32
+**Automação**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/githubactions-dark.svg"><img src="assets/icons/githubactions-light.svg" alt="" width="22" height="22"></picture> GitHub Actions &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/arduino-dark.svg"><img src="assets/icons/arduino-light.svg" alt="" width="22" height="22"></picture> Arduino e ESP32
 
 ## Atividade no GitHub
 
