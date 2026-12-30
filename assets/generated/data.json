@@ -1,0 +1,27 @@
+{
+  "period": [
+    "2025-12-28",
+    "2026-12-30"
+  ],
+  "fingerprint": {
+    "first_week": "2025-12-28",
+    "contributions": {
+      "2026-10-21": 4,
+      "2026-12-30": 13
+    },
+    "current_streak": 1,
+    "longest_streak": 1,
+    "languages_bytes": {
+      "Batchfile": 3073,
+      "CSS": 33211,
+      "Dockerfile": 1193,
+      "HTML": 1764729,
+      "JavaScript": 115893,
+      "Mako": 468,
+      "PLpgSQL": 12063,
+      "PowerShell": 2384,
+      "Python": 454233,
+      "TypeScript": 433836
+    }
+  }
+}
