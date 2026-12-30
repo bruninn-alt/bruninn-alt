@@ -15,7 +15,7 @@ Um losango vermelho e dois pulsos percorrem os dias com atividade, três vezes, 
 
 ## O banner
 
-As letras do nome sobem uma a uma, os pontos do retrato se juntam e a frase é digitada. Tudo acontece uma vez, em menos de quatro segundos. Há versões `-static` para quem pede menos movimento no sistema.
+As letras do nome sobem uma a uma, os pontos do retrato se juntam e a frase desliza. Tudo acontece uma vez, em menos de quatro segundos. Há versões `-static` para quem pede menos movimento no sistema.
 
 ## Atualizar
 
