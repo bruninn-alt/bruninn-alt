@@ -67,7 +67,7 @@ estudando  bancos de dados e IA
 </picture>
 
 <!-- atividade:inicio -->
-**17 contribuições públicas** em 1 dia, de 28/12/2025 a 30/12/2026. Sequência atual: **1 dia**. Maior sequência no período: **1 dia**.
+**18 contribuições públicas** em 1 dia, de 28/12/2025 a 30/12/2026. Sequência atual: **1 dia**. Maior sequência no período: **1 dia**.
 
 <details>
 <summary>Linguagens nos repositórios públicos</summary>
