@@ -74,12 +74,12 @@ learning  databases and AI
 </picture>
 
 <!-- atividade:inicio -->
-**19 public contributions** on 2 days, Dec 28, 2025 to Dec 30, 2026. Current streak: **1 day**. Longest streak in this period: **1 day**.
+**17 public contributions** on 1 day, Dec 28, 2025 to Dec 30, 2026. Current streak: **1 day**. Longest streak in this period: **1 day**.
 
 <details>
 <summary>Languages in public repositories</summary>
 
-HTML 62.6% · Python 16.1% · TypeScript 15.4% · JavaScript 4.1% · CSS 1.2% · Other 0.7%
+Python 41.3% · TypeScript 39.5% · JavaScript 10.5% · HTML 3.9% · CSS 3.0% · Other 1.7%
 
 <sub>Share by code size, excluding forks, archived repositories and this profile. Size does not measure proficiency.</sub>
 

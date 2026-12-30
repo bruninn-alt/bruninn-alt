@@ -74,12 +74,12 @@ estudando  bancos de dados e IA
 </picture>
 
 <!-- atividade:inicio -->
-**19 contribuições públicas** em 2 dias, de 28/12/2025 a 30/12/2026. Sequência atual: **1 dia**. Maior sequência no período: **1 dia**.
+**17 contribuições públicas** em 1 dia, de 28/12/2025 a 30/12/2026. Sequência atual: **1 dia**. Maior sequência no período: **1 dia**.
 
 <details>
 <summary>Linguagens nos repositórios públicos</summary>
 
-HTML 62,6% · Python 16,1% · TypeScript 15,4% · JavaScript 4,1% · CSS 1,2% · Outras 0,7%
+Python 41,3% · TypeScript 39,5% · JavaScript 10,5% · HTML 3,9% · CSS 3,0% · Outras 1,7%
 
 <sub>Percentual por tamanho do código, sem forks, arquivados e este perfil. Tamanho não mede proficiência.</sub>
 
